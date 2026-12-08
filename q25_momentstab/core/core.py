@@ -1,11 +1,12 @@
 
 """形状指标（现象：整体缩放后结果变形，大偏移小波动时完全失真）。"""
 
-_STATS = {"visits": 0}
+_STATS = {"visits": 0, "peak": 0}
 
 
 def reset_stats():
     _STATS["visits"] = 0
+    _STATS["peak"] = 0
 
 
 def stats():
