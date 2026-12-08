@@ -14,5 +14,5 @@ def stats():
 
 
 def shape(values):
-    """values: 一维数值序列。返回 (均值, 标准差, 偏度, 峰度)。"""
+    """values: 一维数值序列。返回 (均值, 标准差, 偏度)。"""
     raise NotImplementedError
